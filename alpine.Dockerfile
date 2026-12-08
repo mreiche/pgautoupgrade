@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=alpine versioning=loose
-ARG ALPINE_VERSION=3.24.4
+ARG ALPINE_VERSION=3.25.0
 
 ### Things we need in all build containers
 FROM alpine:${ALPINE_VERSION} AS base-build
